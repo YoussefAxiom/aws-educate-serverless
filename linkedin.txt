@@ -1,0 +1,3 @@
+العنوان: Serverless handler pattern: pure logic behind a Lambda entry point
+الوصف: An API Gateway style handler where the business logic is separated from the runtime so it can be unit tested offline.
+المهارات: Serverless, AWS Lambda, Python, API Design
